@@ -1,0 +1,27 @@
+*{
+    margin: 0%;
+    padding: 0%;
+}
+
+body{
+    text-align: center;
+    box-sizing: border-box;
+    background: linear-gradient(to right, rgb(170, 59, 214),rgb(96, 25, 177), rgb(22, 60, 182));
+    color: rgb(255, 255, 255);
+    font-size: 1.4rem;
+    font-weight: bold;
+}
+
+h1{
+    font-family: 'Lucida Sans';
+    color: rgb(255, 255, 255);
+}
+
+input{
+    background-color: black;
+    border-radius: 8px;
+    text-align: center;
+    color: rgb(255, 255, 255);
+    padding: 8px;
+    font-size: 1.4rem;
+}
